@@ -1,0 +1,3 @@
+1. This basic [tutorial](https://learn.microsoft.com/en-us/visualstudio/vsto/walkthrough-creating-your-first-vsto-add-in-for-outlook?view=vs-2022&tabs=csharp)  on a "helloworld" VSTO is well done and works flawlessly. Unfortuntaley I was not able to add an event handler that handles changes in the email text
+2. This(https://learn.microsoft.com/en-us/visualstudio/vsto/office-ui-customization?view=vs-2022) and [this](https://learn.microsoft.com/en-us/visualstudio/vsto/walkthrough-creating-a-custom-tab-by-using-the-ribbon-designer?view=vs-2022) are  about UI customization
+3. [This](https://www.codeproject.com/Articles/1112815/How-to-Create-an-Add-in-for-Microsoft-Outlook) is a great hands-on resource on how to create a custom VSTO plugin for outlook
