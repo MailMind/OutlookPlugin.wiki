@@ -1,0 +1,1 @@
+This page should collect ideas about the general project architecture
