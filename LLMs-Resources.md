@@ -3,3 +3,4 @@
 - [llama.cpp-memory requirements](https://github.com/ggerganov/llama.cpp#memorydisk-requirements)
 - [gpt4all-C# bindings](https://github.com/nomic-ai/gpt4all/tree/main/gpt4all-bindings/csharp)
 - [Train new llm from scratch](https://huggingface.co/blog/how-to-train)
+- [Enron email dataset](https://www.kaggle.com/datasets/wcukierski/enron-email-dataset)
